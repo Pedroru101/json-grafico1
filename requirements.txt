@@ -1,2 +1,17 @@
-flask
-matplotlib
+# Core dependencies con versiones específicas
+Flask==3.0.0
+Werkzeug==3.0.1
+
+# Data validation
+pydantic==2.5.2
+pydantic-core==2.14.5
+
+# Graphing
+matplotlib==3.8.2
+numpy==1.26.2
+
+# WSGI server para producción
+gunicorn==21.2.0
+
+# Utilidades
+python-dotenv==1.0.0
